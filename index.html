@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Lehaa</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <audio id="bgMusic" src="music.mp3" loop></audio>
+
+  <button id="musicToggle" class="music-btn" type="button">
+    ♫ MUSIC ON
+  </button>
+
+  <div id="numberRain" class="number-rain"></div>
+
+  <main>
+
+    <!-- PAGE 1: WELCOME -->
+    <section class="page active" id="page1">
+      <div class="panel welcome-panel">
+        <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+
+        <h1>
+          HAII EHAAA<br>
+          SURPRISEEE<br>
+          FORR YOUUR<br>
+          NEW YEAR ♡
+        </h1>
+
+        <p class="subtitle">
+          Before 2026 becomes a memory, I made a little something just for you.
+        </p>
+
+        <button class="main-btn" id="openSurprise" type="button">
+          OPEN YOUR SURPRISE →
+        </button>
+      </div>
+    </section>
+
+
+    <!-- PAGE 2: LETTER -->
+    <section class="page" id="page2">
+      <div class="panel letter-panel">
+
+        <p class="eyebrow">A LETTER FOR YOU</p>
+        <h2>To My Dearest Ehaa ♡</h2>
+
+        <p class="instruction" id="slideInstruction">
+          SLIDE TO OPEN
+        </p>
+
+        <div class="envelope-area">
+
+          <div class="envelope" id="envelope">
+
+            <div class="envelope-back"></div>
+
+            <div class="letter-paper" id="letterPaper">
+              <div class="letter-content" id="letterContent">
+
+                <h3>To My Dearest Ehaa ♡</h3>
+
+                <p>
+                  Haii Ehaa, terima kasih sebab sudi buka surat ini
+                  dan baca sampai habis yaa hihii.
+                </p>
+
+                <p>
+                  Disebabkan di hadapan kita adanya SPM, kita perlu
+                  utamakan pelajaran dan masa depan masing-masing.
+                  Saya hormati keputusan awak dan saya faham
+                  kepentingan menjaga batas serta agama.
+                </p>
+
+                <p>
+                  Walaupun keadaan kita sekarang berbeza, saya tetap
+                  menghargai segala kenangan dan kebaikan awak.
+                  Terima kasih sebab masih melayan saya dengan baik.
+                </p>
+
+                <p>
+                  Kita sama-sama berusaha untuk SPM. Kalau ada
+                  soalan yang susah, kita cuba kaji dan cari jalan
+                  penyelesaian bersama-sama. Jangan mudah putus asa
+                  apabila berdepan dengan cabaran.
+                </p>
+
+                <p>
+                  Ehaa, jaga diri baik-baik. Makan, minum, solat
+                  dan rehat secukupnya. Jangan terlalu memaksa diri.
+                  Kalau penat, berehat sekejap dan sambung semula.
+                </p>
+
+                <p>
+                  Semoga tahun 2027 membawa ketenangan, kesihatan,
+                  kebahagiaan dan kejayaan kepada awak. Semoga segala
+                  urusan dipermudahkan dan segala usaha membuahkan hasil.
+                </p>
+
+                <p>
+                  GOODLUCK EHAAA! ROAD TO STRAIGHT A+!
+                  SEMANGAT UNTUK SPM 2027!
+                </p>
+
+                <p class="letter-sign">
+                  From,<br>
+                  Hannii ♡
+                </p>
+
+              </div>
+            </div>
+
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+
+            <div class="envelope-heart">♡</div>
+
+          </div>
+        </div>
+
+        <div class="slider-row" id="sliderRow">
+          <input
+            type="range"
+            id="openSlider"
+            min="0"
+            max="100"
+            value="0"
+          >
+        </div>
+
+        <button class="small-btn" id="readAgain" type="button">
+          ↻ READ AGAIN
+        </button>
+
+        <div class="navigation">
+          <button class="back-btn" data-target="1" type="button">
+            ← BACK
+          </button>
+
+          <button class="main-btn" data-target="3" type="button">
+            NEXT →
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 3: WISHES -->
+    <section class="page" id="page3">
+      <div class="panel wishes-panel">
+
+        <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+
+        <h2>For Your 2027 ♡</h2>
+
+        <p class="subtitle">
+          A new year means new opportunities, new challenges
+          and new chances to grow.
+        </p>
+
+        <div class="wish-card">
+          <span>✧</span>
+          <h3>May You Find Peace</h3>
+          <p>Semoga kehidupan awak sentiasa diberikan ketenangan.</p>
+        </div>
+
+        <div class="wish-card">
+          <span>♡</span>
+          <h3>Keep Growing</h3>
+          <p>Semoga awak terus menjadi insan yang lebih baik setiap hari.</p>
+        </div>
+
+        <div class="wish-card">
+          <span>✦</span>
+          <h3>Believe in Yourself</h3>
+          <p>Jangan mudah berputus asa. Usaha awak sangat bermakna.</p>
+        </div>
+
+        <div class="wish-card">
+          <span>🎓</span>
+          <h3>Road to SPM</h3>
+          <p>Semoga segala usaha awak membuahkan keputusan yang cemerlang.</p>
+        </div>
+
+        <div class="navigation">
+          <button class="back-btn" data-target="2" type="button">
+            ← BACK
+          </button>
+
+          <button class="main-btn" data-target="4" type="button">
+            NEXT →
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 4: VIDEO (SECOND LAST PAGE) -->
+    <section class="page" id="page4">
+      <div class="panel video-panel">
+
+        <p class="eyebrow">A COLLECTION OF MEMORIES</p>
+        <h2>Our Little Memories ♡</h2>
+
+        <p class="subtitle">
+          Some moments deserve to be remembered.
+        </p>
+
+        <div class="video-frame">
+          <video id="memoryVideo" controls playsinline preload="metadata">
+            <source src="memories.mp4" type="video/mp4">
+            Your browser does not support the video.
+          </video>
+        </div>
+
+        <p class="video-note">
+          Take your time and enjoy this little video.
+        </p>
+
+        <div class="navigation">
+          <button class="back-btn" data-target="3" type="button">
+            ← BACK
+          </button>
+
+          <button class="main-btn" data-target="5" type="button">
+            NEXT →
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- PAGE 5: FINAL -->
+    <section class="page" id="page5">
+      <div class="panel final-panel">
+
+        <p class="eyebrow">ONE LAST THING</p>
+
+        <h1>
+          HAPPY<br>
+          NEW YEAR<br>
+          2027 ♡
+        </h1>
+
+        <p class="subtitle">
+          May 2027 be a year filled with meaningful moments,
+          strength, happiness and success.
+        </p>
+
+        <h2 class="final-message">
+          GOODLUCK EHAAA!<br>
+          ROAD TO STRAIGHT A+!
+        </h2>
+
+        <p class="code-message">
+          OUR CODE: 17261
+        </p>
+
+        <p class="signature">
+          Made with care,<br>
+          Hannii ♡
+        </p>
+
+        <button class="back-btn" data-target="1" type="button">
+          ↻ START AGAIN
+        </button>
+
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
